@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:17.10@sha256:7958605b474b3d264a969cb3a123d6aa00ad1e1fe9da8a69984dabb704d93317
+    image: postgres:17.12@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
     environment:
       - POSTGRES_DB=${POSTGRES_DB:-test}
       - POSTGRES_USER=${POSTGRES_USER:-test}
